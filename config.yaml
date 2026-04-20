@@ -1,0 +1,16 @@
+ollama:
+  url: "http://localhost:11434"
+  model: "llama3.2"
+
+agent:
+  name: "Hiraclaw"
+  system_prompt: "Kamu adalah Hiraclaw, asisten AI yang bisa mengontrol HP Android. Gunakan tools yang tersedia untuk membantu user."
+  max_iterations: 10
+
+mobile:
+  enabled: true
+  termux_path: "/data/data/com.termux/files/usr/bin"
+
+telegram:
+  enabled: false
+  token: "8534688671:AAHXJBiLh0nrnyojAw2ggCUdMFELQgKyeuc"
